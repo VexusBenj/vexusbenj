@@ -1,0 +1,161 @@
+/* Styles propres à portfolio.html — chargé après style.css (réutilise ses variables) */
+
+.logo {
+  text-decoration: none;
+}
+
+/* Boutons */
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.btn-outline:hover {
+  background: var(--bg3);
+}
+
+/* Sections */
+.pf-section {
+  padding: 5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.pf-section h2 {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 1.6rem;
+  letter-spacing: -0.02em;
+  margin-bottom: 2.5rem;
+}
+
+.pf-subtitle {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  margin: 2.5rem 0 1rem;
+}
+
+/* Présentation */
+.pf-text {
+  max-width: 680px;
+}
+
+.pf-text p {
+  color: var(--text-muted);
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.tags li {
+  font-size: 0.85rem;
+  padding: 0.4rem 0.9rem;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+/* Formations */
+.timeline {
+  border-left: 1px solid var(--border);
+  padding-left: 1.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.2rem;
+}
+
+.timeline-date {
+  font-size: 0.8rem;
+  color: var(--accent);
+}
+
+.timeline-item h3 {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin: 0.2rem 0;
+}
+
+.timeline-place {
+  color: var(--text);
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+}
+
+.timeline-item p:last-child {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* Projets */
+.project {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  margin-bottom: 1.2rem;
+}
+
+.project-ue {
+  font-size: 0.8rem;
+  color: var(--accent);
+  margin-bottom: 0.4rem;
+}
+
+.project h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.project h4 {
+  font-family: 'Syne', sans-serif;
+  font-size: 0.85rem;
+  margin: 1rem 0 0.3rem;
+}
+
+.project-img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-top: 1.2rem;
+}
+
+/* Liens */
+.pf-section .link-list {
+  margin-top: 0;
+}
+
+/* Footer */
+footer a {
+  color: var(--text-muted);
+}
+
+footer a:hover {
+  color: var(--text);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  nav ul {
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .pf-section {
+    padding: 3.5rem 0;
+  }
+}
