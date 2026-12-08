@@ -126,3 +126,29 @@ footer { border-top: 1px solid var(--ligne); padding: 2rem 0; color: var(--discr
 .logo-vide { display: flex; align-items: center; justify-content: center; background: var(--fond); border: 3px solid var(--ligne); font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-style: italic; font-size: 2.2rem; color: var(--discret); }
 .poule-tag { color: var(--orange); font-weight: 700; }
 .cap-ligne { color: var(--discret); font-size: .9rem; }
+.carte-equipe .joueurs-equipe {
+  list-style: none;
+  margin: .9rem 0 0;
+  padding: .7rem 0 0;
+  border-top: 1px solid var(--ligne);
+  text-align: left;
+  font-size: .92rem;
+}
+
+.carte-equipe .joueurs-equipe li {
+  padding: .15rem 0;
+  color: var(--texte);
+}
+
+.carte-equipe .joueurs-equipe .cap {
+  color: var(--orange);
+  font-weight: 700;
+  font-size: .78rem;
+  letter-spacing: .04em;
+  margin-left: .35rem;
+}
+
+.carte-equipe .joueurs-equipe .vide {
+  text-align: center;
+  font-size: .88rem;
+}
