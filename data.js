@@ -11,13 +11,13 @@
 // ============================================================
 
 const LIGUE = {
-  pointsVictoire: 3, // points gagnés pour une victoire (défaite = 0)
+  pointsVictoire: 1, // points gagnés pour une victoire (défaite = 0)
 
   poules: [
     {
       nom: "A",
       equipes: [
-        { nom: "Équipe A1", logo: "img/logos/equipe-a1.png", capitaine: "Joueur 1", joueurs: ["Joueur 1", "Joueur 2", "Joueur 3"] },
+        { nom: "GOD1", logo: "img/logos/equipe-a1.png", capitaine: "VexusBenj", joueurs: ["VexusBenj", " Neyoh", "Warm"] },
         { nom: "Équipe A2", capitaine: "Joueur 4", joueurs: ["Joueur 4", "Joueur 5", "Joueur 6", "Joueur 7"] },
         { nom: "Équipe A3", capitaine: "Joueur 8", joueurs: ["Joueur 8", "Joueur 9", "Joueur 10"] },
         { nom: "Équipe A4", capitaine: "Joueur 11", joueurs: ["Joueur 11", "Joueur 12", "Joueur 13"] },
