@@ -31,7 +31,7 @@ function carteEquipe(equipe, nomPoule) {
         const estCap = joueur === equipe.capitaine;
         return el("li", null,
           joueur,
-          estCap ? el("span", "cap", "CAP") : null
+          estCap ? el("span", "cap", " CAP") : null
         );
       })
     : [el("li", "vide", "Joueurs non renseignés")];
