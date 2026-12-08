@@ -1,0 +1,70 @@
+// ============================================================
+//  TOUTES LES DONNÉES DE LA LIGUE SONT ICI. Modifie ce fichier, c'est tout.
+//
+//  - Équipe : nom, capitaine (doit être dans joueurs), joueurs (3 à 5)
+//  - Match  : equipe1 / equipe2 (noms EXACTEMENT comme dans equipes),
+//             score1 / score2 = nombre de games gagnées (ex. 3 et 1),
+//             journee = numéro de la semaine, date = texte libre (optionnel)
+//  - Match pas encore joué : score1: null, score2: null
+//  - Le classement se calcule tout seul à partir des matchs.
+// ============================================================
+
+const LIGUE = {
+  pointsVictoire: 1, // points gagnés pour une victoire (défaite = 0)
+
+  poules: [
+    {
+      nom: "A",
+      equipes: [
+        { nom: "Équipe A1", capitaine: "Joueur 1", joueurs: ["Joueur 1", "Joueur 2", "Joueur 3"] },
+        { nom: "Équipe A2", capitaine: "Joueur 4", joueurs: ["Joueur 4", "Joueur 5", "Joueur 6", "Joueur 7"] },
+        { nom: "Équipe A3", capitaine: "Joueur 8", joueurs: ["Joueur 8", "Joueur 9", "Joueur 10"] },
+        { nom: "Équipe A4", capitaine: "Joueur 11", joueurs: ["Joueur 11", "Joueur 12", "Joueur 13"] },
+        { nom: "Équipe A5", capitaine: "Joueur 14", joueurs: ["Joueur 14", "Joueur 15", "Joueur 16"] },
+        { nom: "Équipe A6", capitaine: "Joueur 17", joueurs: ["Joueur 17", "Joueur 18", "Joueur 19"] }
+      ],
+      matchs: [
+        // Exemples : à remplacer par les vrais matchs
+        { journee: 1, date: "12/01", equipe1: "Équipe A1", equipe2: "Équipe A2", score1: 3, score2: 1 },
+        { journee: 1, date: "12/01", equipe1: "Équipe A3", equipe2: "Équipe A4", score1: 2, score2: 3 },
+        { journee: 1, date: "13/01", equipe1: "Équipe A5", equipe2: "Équipe A6", score1: null, score2: null }
+      ]
+    },
+    {
+      nom: "B",
+      equipes: [
+        { nom: "Équipe B1", capitaine: "Joueur 1", joueurs: ["Joueur 1", "Joueur 2", "Joueur 3"] },
+        { nom: "Équipe B2", capitaine: "Joueur 4", joueurs: ["Joueur 4", "Joueur 5", "Joueur 6"] },
+        { nom: "Équipe B3", capitaine: "Joueur 7", joueurs: ["Joueur 7", "Joueur 8", "Joueur 9"] },
+        { nom: "Équipe B4", capitaine: "Joueur 10", joueurs: ["Joueur 10", "Joueur 11", "Joueur 12"] },
+        { nom: "Équipe B5", capitaine: "Joueur 13", joueurs: ["Joueur 13", "Joueur 14", "Joueur 15"] },
+        { nom: "Équipe B6", capitaine: "Joueur 16", joueurs: ["Joueur 16", "Joueur 17", "Joueur 18"] }
+      ],
+      matchs: []
+    },
+    {
+      nom: "C",
+      equipes: [
+        { nom: "Équipe C1", capitaine: "Joueur 1", joueurs: ["Joueur 1", "Joueur 2", "Joueur 3"] },
+        { nom: "Équipe C2", capitaine: "Joueur 4", joueurs: ["Joueur 4", "Joueur 5", "Joueur 6"] },
+        { nom: "Équipe C3", capitaine: "Joueur 7", joueurs: ["Joueur 7", "Joueur 8", "Joueur 9"] },
+        { nom: "Équipe C4", capitaine: "Joueur 10", joueurs: ["Joueur 10", "Joueur 11", "Joueur 12"] },
+        { nom: "Équipe C5", capitaine: "Joueur 13", joueurs: ["Joueur 13", "Joueur 14", "Joueur 15"] },
+        { nom: "Équipe C6", capitaine: "Joueur 16", joueurs: ["Joueur 16", "Joueur 17", "Joueur 18"] }
+      ],
+      matchs: []
+    },
+    {
+      nom: "D",
+      equipes: [
+        { nom: "Équipe D1", capitaine: "Joueur 1", joueurs: ["Joueur 1", "Joueur 2", "Joueur 3"] },
+        { nom: "Équipe D2", capitaine: "Joueur 4", joueurs: ["Joueur 4", "Joueur 5", "Joueur 6"] },
+        { nom: "Équipe D3", capitaine: "Joueur 7", joueurs: ["Joueur 7", "Joueur 8", "Joueur 9"] },
+        { nom: "Équipe D4", capitaine: "Joueur 10", joueurs: ["Joueur 10", "Joueur 11", "Joueur 12"] },
+        { nom: "Équipe D5", capitaine: "Joueur 13", joueurs: ["Joueur 13", "Joueur 14", "Joueur 15"] },
+        { nom: "Équipe D6", capitaine: "Joueur 16", joueurs: ["Joueur 16", "Joueur 17", "Joueur 18"] }
+      ],
+      matchs: []
+    }
+  ]
+};
