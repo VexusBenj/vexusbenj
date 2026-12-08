@@ -1,7 +1,8 @@
 // ============================================================
 //  TOUTES LES DONNÉES DE LA LIGUE SONT ICI. Modifie ce fichier, c'est tout.
 //
-//  - Équipe : nom, capitaine (doit être dans joueurs), joueurs (3 à 5)
+//  - Équipe : nom, capitaine (doit être dans joueurs), joueurs (3 à 5),
+//             logo (optionnel) = chemin de l'image, ex. "img/logos/mon-equipe.png"
 //  - Match  : equipe1 / equipe2 (noms EXACTEMENT comme dans equipes),
 //             score1 / score2 = nombre de games gagnées (ex. 3 et 1),
 //             journee = numéro de la semaine, date = texte libre (optionnel)
@@ -10,13 +11,13 @@
 // ============================================================
 
 const LIGUE = {
-  pointsVictoire: 1, // points gagnés pour une victoire (défaite = 0)
+  pointsVictoire: 3, // points gagnés pour une victoire (défaite = 0)
 
   poules: [
     {
       nom: "A",
       equipes: [
-        { nom: "Équipe A1", capitaine: "Joueur 1", joueurs: ["Joueur 1", "Joueur 2", "Joueur 3"] },
+        { nom: "Équipe A1", logo: "img/logos/equipe-a1.png", capitaine: "Joueur 1", joueurs: ["Joueur 1", "Joueur 2", "Joueur 3"] },
         { nom: "Équipe A2", capitaine: "Joueur 4", joueurs: ["Joueur 4", "Joueur 5", "Joueur 6", "Joueur 7"] },
         { nom: "Équipe A3", capitaine: "Joueur 8", joueurs: ["Joueur 8", "Joueur 9", "Joueur 10"] },
         { nom: "Équipe A4", capitaine: "Joueur 11", joueurs: ["Joueur 11", "Joueur 12", "Joueur 13"] },
