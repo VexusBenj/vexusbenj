@@ -25,12 +25,23 @@ function carteEquipe(equipe, nomPoule) {
     visuel = pastille(equipe.nom);
   }
 
+  const joueurs = Array.isArray(equipe.joueurs) ? equipe.joueurs : [];
+  const itemsJoueurs = joueurs.length
+    ? joueurs.map(joueur => {
+        const estCap = joueur === equipe.capitaine;
+        return el("li", null,
+          joueur,
+          estCap ? el("span", "cap", "CAP") : null
+        );
+      })
+    : [el("li", "vide", "Joueurs non renseignés")];
+
   const lien = el("a", "carte-equipe", visuel,
     el("h3", null, equipe.nom),
     el("p", "poule-tag", "Poule " + nomPoule),
-    el("p", "cap-ligne", "Capitaine : " + equipe.capitaine)
+    el("ul", "joueurs-equipe", ...itemsJoueurs)
   );
-  lien.href = "poules.html#" + nomPoule; // clic = va voir la poule de l'équipe
+  lien.href = "poules.html#" + nomPoule;
   return lien;
 }
 
