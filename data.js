@@ -17,7 +17,7 @@ const LIGUE = {
     {
       nom: "A",
       equipes: [
-        { nom: "GOD1", logo: "logo/equipe-a1.png", capitaine: "VexusBenj", joueurs: ["VexusBenj", " Neyoh", "Warm"] },
+        { nom: "GOD1", logo: "logo/logoGOD1.png", capitaine: "VexusBenj", joueurs: ["VexusBenj", " Neyoh", "Warm"] },
         { nom: "EXALTIA GTR", logo : "logo/logoExaltia.png", capitaine: "trkz", joueurs: ["trkz", "Gropic", "Raiiko"] },
         { nom: "Équipe A3", capitaine: "Joueur 8", joueurs: ["Joueur 8", "Joueur 9", "Joueur 10"] },
         { nom: "Équipe A4", capitaine: "Joueur 11", joueurs: ["Joueur 11", "Joueur 12", "Joueur 13"] },
