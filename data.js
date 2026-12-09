@@ -26,7 +26,7 @@ const LIGUE = {
       ],
       matchs: [
         // Exemples : à remplacer par les vrais matchs
-        { journee: 1, date: "12/01", equipe1: "GOD1", equipe2: "Équipe A2", score1: 3, score2: 1 },
+        { journee: 1, date: "12/01", equipe1: "GOD1", equipe2: "EXALTIA GTR", score1: 3, score2: 1 },
         { journee: 1, date: "12/01", equipe1: "Équipe A3", equipe2: "Équipe A4", score1: 2, score2: 3 },
         { journee: 1, date: "13/01", equipe1: "Équipe A5", equipe2: "Équipe A6", score1: null, score2: null }
       ]
