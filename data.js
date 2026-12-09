@@ -26,9 +26,25 @@ const LIGUE = {
       ],
       matchs: [
         // Exemples : à remplacer par les vrais matchs
-        { journee: 1, date: "12/01", equipe1: "GOD1", equipe2: "EXALTIA GTR", score1: 3, score2: 1 },
-        { journee: 1, date: "12/01", equipe1: "Équipe A3", equipe2: "Équipe A4", score1: 2, score2: 3 },
-        { journee: 1, date: "13/01", equipe1: "Équipe A5", equipe2: "Équipe A6", score1: null, score2: null }
+        { journee: 1, date: "../01", equipe1: "GOD1", equipe2: "EXALTIA GTR", score1: null, score2: null },
+        { journee: 1, date: "../01", equipe1: "Équipe A3", equipe2: "Équipe A4", score1: null, score2: null },
+        { journee: 1, date: "../01", equipe1: "Équipe A5", equipe2: "Équipe A6", score1: null, score2: null },
+        
+        { journee: 2, date: "../01", equipe1: "GOD1", equipe2: "Équipe A4", score1: null, score2: null },
+        { journee: 2, date: "../01", equipe1: "EXALTIA GTR", equipe2: "Équipe A6", score1: null, score2: null },
+        { journee: 2, date: "../01", equipe1: "Équipe A3", equipe2: "Équipe A5", score1: null, score2: null },
+        
+        { journee: 3, date: "../01", equipe1: "GOD1", equipe2: "Équipe A6", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "EXALTIA GTR", equipe2: "Équipe A3", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "Équipe A4", equipe2: "Équipe A5", score1: null, score2: null },
+        
+        { journee: 4, date: "../01", equipe1: "GOD1", equipe2: "Équipe A5", score1: null, score2: null },
+        { journee: 4, date: "../01", equipe1: "EXALTIA GTR", equipe2: "Équipe A4", score1: null, score2: null },
+        { journee: 4, date: "../01", equipe1: "Équipe A3", equipe2: "Équipe A6", score1: null, score2: null },
+        
+        { journee: 5, date: "../01", equipe1: "GOD1", equipe2: "Équipe A3", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "EXALTIA GTR", equipe2: "Équipe A5", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "Équipe 4", equipe2: "Équipe A6", score1: null, score2: null }
       ]
     },
     {
