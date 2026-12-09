@@ -44,7 +44,7 @@ const LIGUE = {
         
         { journee: 5, date: "../01", equipe1: "GOD1", equipe2: "Équipe A3", score1: null, score2: null },
         { journee: 5, date: "../01", equipe1: "EXALTIA GTR", equipe2: "Équipe A5", score1: null, score2: null },
-        { journee: 5, date: "../01", equipe1: "Équipe 4", equipe2: "Équipe A6", score1: null, score2: null }
+        { journee: 5, date: "../01", equipe1: "Équipe A4", equipe2: "Équipe A6", score1: null, score2: null }
       ]
     },
     {
@@ -57,7 +57,28 @@ const LIGUE = {
         { nom: "Équipe B5", capitaine: "Joueur 13", joueurs: ["Joueur 13", "Joueur 14", "Joueur 15"] },
         { nom: "Équipe B6", capitaine: "Joueur 16", joueurs: ["Joueur 16", "Joueur 17", "Joueur 18"] }
       ],
-      matchs: []
+      matchs: [
+        // Exemples : à remplacer par les vrais matchs
+        { journee: 1, date: "../01", equipe1: "Équipe B1", equipe2: "Équipe B2", score1: null, score2: null },
+        { journee: 1, date: "../01", equipe1: "Équipe B3", equipe2: "Équipe B4", score1: null, score2: null },
+        { journee: 1, date: "../01", equipe1: "Équipe B5", equipe2: "Équipe B6", score1: null, score2: null },
+        
+        { journee: 2, date: "../01", equipe1: "Équipe B1", equipe2: "Équipe B4", score1: null, score2: null },
+        { journee: 2, date: "../01", equipe1: "Équipe B2", equipe2: "Équipe B6", score1: null, score2: null },
+        { journee: 2, date: "../01", equipe1: "Équipe B3", equipe2: "Équipe B5", score1: null, score2: null },
+        
+        { journee: 3, date: "../01", equipe1: "Équipe B1", equipe2: "Équipe B6", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "Équipe B2", equipe2: "Équipe B3", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "Équipe B4", equipe2: "Équipe B5", score1: null, score2: null },
+        
+        { journee: 4, date: "../01", equipe1: "Équipe B1", equipe2: "Équipe B5", score1: null, score2: null },
+        { journee: 4, date: "../01", equipe1: "Équipe B2", equipe2: "Équipe B4", score1: null, score2: null },
+        { journee: 4, date: "../01", equipe1: "Équipe B3", equipe2: "Équipe B6", score1: null, score2: null },
+        
+        { journee: 5, date: "../01", equipe1: "Équipe B1", equipe2: "Équipe B3", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "Équipe B2", equipe2: "Équipe B5", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "Équipe B4", equipe2: "Équipe B6", score1: null, score2: null }
+      ]
     },
     {
       nom: "C",
@@ -69,7 +90,28 @@ const LIGUE = {
         { nom: "Équipe C5", capitaine: "Joueur 13", joueurs: ["Joueur 13", "Joueur 14", "Joueur 15"] },
         { nom: "Équipe C6", capitaine: "Joueur 16", joueurs: ["Joueur 16", "Joueur 17", "Joueur 18"] }
       ],
-      matchs: []
+      matchs: [
+        // Exemples : à remplacer par les vrais matchs
+        { journee: 1, date: "../01", equipe1: "Équipe C1", equipe2: "Équipe C2", score1: null, score2: null },
+        { journee: 1, date: "../01", equipe1: "Équipe C3", equipe2: "Équipe C4", score1: null, score2: null },
+        { journee: 1, date: "../01", equipe1: "Équipe C5", equipe2: "Équipe C6", score1: null, score2: null },
+        
+        { journee: 2, date: "../01", equipe1: "Équipe C1", equipe2: "Équipe C4", score1: null, score2: null },
+        { journee: 2, date: "../01", equipe1: "Équipe C2", equipe2: "Équipe C6", score1: null, score2: null },
+        { journee: 2, date: "../01", equipe1: "Équipe C3", equipe2: "Équipe C5", score1: null, score2: null },
+        
+        { journee: 3, date: "../01", equipe1: "Équipe C1", equipe2: "Équipe C6", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "Équipe C2", equipe2: "Équipe C3", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "Équipe C4", equipe2: "Équipe C5", score1: null, score2: null },
+        
+        { journee: 4, date: "../01", equipe1: "Équipe C1", equipe2: "Équipe C5", score1: null, score2: null },
+        { journee: 4, date: "../01", equipe1: "Équipe C2", equipe2: "Équipe C4", score1: null, score2: null },
+        { journee: 4, date: "../01", equipe1: "Équipe C3", equipe2: "Équipe C6", score1: null, score2: null },
+        
+        { journee: 5, date: "../01", equipe1: "Équipe C1", equipe2: "Équipe C3", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "Équipe C2", equipe2: "Équipe C5", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "Équipe C4", equipe2: "Équipe C6", score1: null, score2: null }
+      ]
     },
     {
       nom: "D",
@@ -81,7 +123,28 @@ const LIGUE = {
         { nom: "Équipe D5", capitaine: "Joueur 13", joueurs: ["Joueur 13", "Joueur 14", "Joueur 15"] },
         { nom: "Équipe D6", capitaine: "Joueur 16", joueurs: ["Joueur 16", "Joueur 17", "Joueur 18"] }
       ],
-      matchs: []
+      matchs: [
+        // Exemples : à remplacer par les vrais matchs
+        { journee: 1, date: "../01", equipe1: "Équipe D1", equipe2: "Équipe D2", score1: null, score2: null },
+        { journee: 1, date: "../01", equipe1: "Équipe D3", equipe2: "Équipe D4", score1: null, score2: null },
+        { journee: 1, date: "../01", equipe1: "Équipe D5", equipe2: "Équipe D6", score1: null, score2: null },
+        
+        { journee: 2, date: "../01", equipe1: "Équipe D1", equipe2: "Équipe D4", score1: null, score2: null },
+        { journee: 2, date: "../01", equipe1: "Équipe D2", equipe2: "Équipe D6", score1: null, score2: null },
+        { journee: 2, date: "../01", equipe1: "Équipe D3", equipe2: "Équipe D5", score1: null, score2: null },
+        
+        { journee: 3, date: "../01", equipe1: "Équipe D1", equipe2: "Équipe D6", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "Équipe D2", equipe2: "Équipe D3", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "Équipe D4", equipe2: "Équipe D5", score1: null, score2: null },
+      
+        { journee: 4, date: "../01", equipe1: "Équipe D1", equipe2: "Équipe D5", score1: null, score2: null },
+        { journee: 4, date: "../01", equipe1: "Équipe D2", equipe2: "Équipe D4", score1: null, score2: null },
+        { journee: 4, date: "../01", equipe1: "Équipe D3", equipe2: "Équipe D6", score1: null, score2: null },
+  
+        { journee: 5, date: "../01", equipe1: "Équipe D1", equipe2: "Équipe D3", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "Équipe D2", equipe2: "Équipe D5", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "Équipe D4", equipe2: "Équipe D6", score1: null, score2: null }
+      ]
     }
   ]
 };
