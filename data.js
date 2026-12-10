@@ -19,31 +19,31 @@ const LIGUE = {
       equipes: [
         { nom: "GOD1", logo: "logo/logoGOD1.png", capitaine: "VexusBenj", joueurs: ["VexusBenj", " Neyoh", "Warm"] },
         { nom: "EXALTIA GTR", logo : "logo/logoExaltia.png", capitaine: "trkz", joueurs: ["trkz", "Gropic", "Raiiko"] },
-        { nom: "Équipe A3", capitaine: "Joueur 8", joueurs: ["Joueur 8", "Joueur 9", "Joueur 10"] },
+        { nom: "Austral", logo: "logo/logoAustral.png", capitaine: "Kana", joueurs: ["Kana", "wtfaddicted", "razec", "FlyrzZz", "STI_Yannou"] },
         { nom: "Équipe A4", capitaine: "Joueur 11", joueurs: ["Joueur 11", "Joueur 12", "Joueur 13"] },
         { nom: "Équipe A5", capitaine: "Joueur 14", joueurs: ["Joueur 14", "Joueur 15", "Joueur 16"] },
         { nom: "Équipe A6", capitaine: "Joueur 17", joueurs: ["Joueur 17", "Joueur 18", "Joueur 19"] }
       ],
       matchs: [
         // Exemples : à remplacer par les vrais matchs
-        { journee: 1, date: "../01", equipe1: "GOD1", equipe2: "EXALTIA GTR", score1: null, score2: null },
+        { journee: 1, date: "../01", equipe1: "Équipe A1", equipe2: "Équipe A2", score1: null, score2: null },
         { journee: 1, date: "../01", equipe1: "Équipe A3", equipe2: "Équipe A4", score1: null, score2: null },
         { journee: 1, date: "../01", equipe1: "Équipe A5", equipe2: "Équipe A6", score1: null, score2: null },
         
-        { journee: 2, date: "../01", equipe1: "GOD1", equipe2: "Équipe A4", score1: null, score2: null },
-        { journee: 2, date: "../01", equipe1: "EXALTIA GTR", equipe2: "Équipe A6", score1: null, score2: null },
+        { journee: 2, date: "../01", equipe1: "Équipe A1", equipe2: "Équipe A4", score1: null, score2: null },
+        { journee: 2, date: "../01", equipe1: "Équipe A2", equipe2: "Équipe A6", score1: null, score2: null },
         { journee: 2, date: "../01", equipe1: "Équipe A3", equipe2: "Équipe A5", score1: null, score2: null },
         
-        { journee: 3, date: "../01", equipe1: "GOD1", equipe2: "Équipe A6", score1: null, score2: null },
-        { journee: 3, date: "../01", equipe1: "EXALTIA GTR", equipe2: "Équipe A3", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "Équipe A1", equipe2: "Équipe A6", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "Équipe A2", equipe2: "Équipe A3", score1: null, score2: null },
         { journee: 3, date: "../01", equipe1: "Équipe A4", equipe2: "Équipe A5", score1: null, score2: null },
         
-        { journee: 4, date: "../01", equipe1: "GOD1", equipe2: "Équipe A5", score1: null, score2: null },
-        { journee: 4, date: "../01", equipe1: "EXALTIA GTR", equipe2: "Équipe A4", score1: null, score2: null },
+        { journee: 4, date: "../01", equipe1: "Équipe A1", equipe2: "Équipe A5", score1: null, score2: null },
+        { journee: 4, date: "../01", equipe1: "Équipe A2", equipe2: "Équipe A4", score1: null, score2: null },
         { journee: 4, date: "../01", equipe1: "Équipe A3", equipe2: "Équipe A6", score1: null, score2: null },
         
-        { journee: 5, date: "../01", equipe1: "GOD1", equipe2: "Équipe A3", score1: null, score2: null },
-        { journee: 5, date: "../01", equipe1: "EXALTIA GTR", equipe2: "Équipe A5", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "Équipe A1", equipe2: "Équipe A3", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "Équipe A2", equipe2: "Équipe A5", score1: null, score2: null },
         { journee: 5, date: "../01", equipe1: "Équipe A4", equipe2: "Équipe A6", score1: null, score2: null }
       ]
     },
