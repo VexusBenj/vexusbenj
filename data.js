@@ -17,12 +17,12 @@ const LIGUE = {
     {
       nom: "A",
       equipes: [
-        { nom: "GOD1", logo: "logo/logoGOD1.png", capitaine: "VexusBenj", joueurs: ["VexusBenj", " Neyoh", "Warm"] },
+        { nom: "GOD1N 1", logo: "logo/logoGOD1.png", capitaine: "VexusBenj", joueurs: ["VexusBenj", " Neyoh", "Warm"] },
         { nom: "EXALTIA GTR", logo : "logo/logoExaltia.png", capitaine: "trkz", joueurs: ["trkz", "Gropic", "Raiiko"] },
         { nom: "Austral", logo: "logo/logoAustral.png", capitaine: "Kana", joueurs: ["Kana", "wtfaddicted", "razec", "FlyrzZz", "STI_Yannou"] },
         { nom: "K-team", logo: "logo/logoKteam.png", capitaine: "NeKom", joueurs: ["NeKom", "Sogaxi", "Let_me_do_it47"] },
         { nom: "Nitro team", logo: "logo/logoNitroTeam.png", capitaine: "Neyt", joueurs: ["Neyt", "Fly", "Steloos", "LoHic_Geff"] },
-        { nom: "Équipe A6", capitaine: "Joueur 17", joueurs: ["Joueur 17", "Joueur 18", "Joueur 19"] }
+        { nom: "Team MRL", logo: "logo/logoMRL.png", capitaine: "SlowzyVx", joueurs: ["SlowzyVx", "Imperial"] }
       ],
       matchs: [
         // Exemples : à remplacer par les vrais matchs
@@ -50,7 +50,7 @@ const LIGUE = {
     {
       nom: "B",
       equipes: [
-        { nom: "Équipe B1", capitaine: "Joueur 1", joueurs: ["Joueur 1", "Joueur 2", "Joueur 3"] },
+        { nom: "GOD1N 2", logo: "logo/logoGOD1.png", capitaine: "Kempo", joueurs: ["Kempo", "LordFR", "darkblusky"] },
         { nom: "Équipe B2", capitaine: "Joueur 4", joueurs: ["Joueur 4", "Joueur 5", "Joueur 6"] },
         { nom: "Équipe B3", capitaine: "Joueur 7", joueurs: ["Joueur 7", "Joueur 8", "Joueur 9"] },
         { nom: "Équipe B4", capitaine: "Joueur 10", joueurs: ["Joueur 10", "Joueur 11", "Joueur 12"] },
