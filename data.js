@@ -21,7 +21,7 @@ const LIGUE = {
         { nom: "EXALTIA GTR", logo : "logo/logoExaltia.png", capitaine: "trkz", joueurs: ["trkz", "Gropic", "Raiiko"] },
         { nom: "Austral", logo: "logo/logoAustral.png", capitaine: "Kana", joueurs: ["Kana", "wtfaddicted", "razec", "FlyrzZz", "STI_Yannou"] },
         { nom: "K-team", logo: "logo/logoKteam.png", capitaine: "NeKom", joueurs: ["NeKom", "Sogaxi", "Let_me_do_it47"] },
-        { nom: "Équipe A5", capitaine: "Joueur 14", joueurs: ["Joueur 14", "Joueur 15", "Joueur 16"] },
+        { nom: "Nitro team", logo: "logo/logoKteam.png", capitaine: "Neyt", joueurs: ["Neyt", "Fly", "Steloos"] },
         { nom: "Équipe A6", capitaine: "Joueur 17", joueurs: ["Joueur 17", "Joueur 18", "Joueur 19"] }
       ],
       matchs: [
