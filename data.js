@@ -50,8 +50,8 @@ const LIGUE = {
     {
       nom: "B",
       equipes: [
-        { nom: "GOD1N 2", logo: "logo/logoGOD1.png", capitaine: "Kempo", joueurs: ["Kempo", "LordFR", "darkblusky"] },
-        { nom: "Équipe B2", capitaine: "Joueur 4", joueurs: ["Joueur 4", "Joueur 5", "Joueur 6"] },
+        { nom: "GOD1N 2", logo: "logo/logoGOD1.png", capitaine: "Fdanme", joueurs: ["Fdanme", "Lord", "fr_kempo"] },
+        { nom: "Seleciao", capitaine: "Eatex", joueurs: ["Eatex", "hirovega00", "corveeras__","KC_Euclase"] },
         { nom: "Équipe B3", capitaine: "Joueur 7", joueurs: ["Joueur 7", "Joueur 8", "Joueur 9"] },
         { nom: "Équipe B4", capitaine: "Joueur 10", joueurs: ["Joueur 10", "Joueur 11", "Joueur 12"] },
         { nom: "Équipe B5", capitaine: "Joueur 13", joueurs: ["Joueur 13", "Joueur 14", "Joueur 15"] },
