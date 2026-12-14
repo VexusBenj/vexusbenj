@@ -54,7 +54,7 @@ const LIGUE = {
         { nom: "Seleciao", capitaine: "Eatex", joueurs: ["Eatex", "hirovega00", "corveeras__","KC_Euclase"] },
         { nom: "les copaings", capitaine: "Joueur 7", joueurs: ["Joueur 7", "Joueur 8", "Joueur 9"] },
         { nom: "Team BSK", capitaine: "Joueur 10", joueurs: ["Joueur 10", "Joueur 11", "Joueur 12"] },
-        { nom: "Équipe B5", capitaine: "Joueur 13", joueurs: ["Joueur 13", "Joueur 14", "Joueur 15"] },
+        { nom: "Nyxora Esport", capitaine: "Joueur 13", joueurs: ["Joueur 13", "Joueur 14", "Joueur 15"] },
         { nom: "Équipe B6", capitaine: "Joueur 16", joueurs: ["Joueur 16", "Joueur 17", "Joueur 18"] }
       ],
       matchs: [
