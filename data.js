@@ -55,6 +55,8 @@ const LIGUE = {
         { nom: "LES COPAINGS", logo: "logo/logoLesCopaings.png", capitaine: "Gaétan", joueurs: ["Gaétan", "Rico", "Trozer", "Neezko", "Kylian"] },
         { nom: "Team BSK", logo: "logo/logoBSK.png", capitaine: "flofgi", joueurs: ["flofgi", "gabindeutroa", "redaiz"] },
         { nom: "Nyxora Esport", capitaine: "Joueur 13", joueurs: ["Joueur 13", "Joueur 14", "Joueur 15"] },
+        { nom: "test", capitaine: "Joueur 13", joueurs: ["Joueur 13", "Joueur 14", "Joueur 15"] },
+        { nom: "test", capitaine: "Joueur 13", joueurs: ["Joueur 13", "Joueur 14", "Joueur 15"] },
         { nom: "Saint Vergeron", capitaine: "Fightfears", joueurs: ["Fightfears", "Hardaxis", "Tempx_909"] }
       ],
       matchs: [
@@ -78,72 +80,6 @@ const LIGUE = {
         { journee: 5, date: "../01", equipe1: "Équipe B1", equipe2: "Équipe B3", score1: null, score2: null },
         { journee: 5, date: "../01", equipe1: "Équipe B2", equipe2: "Équipe B5", score1: null, score2: null },
         { journee: 5, date: "../01", equipe1: "Équipe B4", equipe2: "Équipe B6", score1: null, score2: null }
-      ]
-    },
-    {
-      nom: "C",
-      equipes: [
-        { nom: "Équipe C1", capitaine: "Joueur 1", joueurs: ["Joueur 1", "Joueur 2", "Joueur 3"] },
-        { nom: "Équipe C2", capitaine: "Joueur 4", joueurs: ["Joueur 4", "Joueur 5", "Joueur 6"] },
-        { nom: "Équipe C3", capitaine: "Joueur 7", joueurs: ["Joueur 7", "Joueur 8", "Joueur 9"] },
-        { nom: "Équipe C4", capitaine: "Joueur 10", joueurs: ["Joueur 10", "Joueur 11", "Joueur 12"] },
-        { nom: "Équipe C5", capitaine: "Joueur 13", joueurs: ["Joueur 13", "Joueur 14", "Joueur 15"] },
-        { nom: "Équipe C6", capitaine: "Joueur 16", joueurs: ["Joueur 16", "Joueur 17", "Joueur 18"] }
-      ],
-      matchs: [
-        // Exemples : à remplacer par les vrais matchs
-        { journee: 1, date: "../01", equipe1: "Équipe C1", equipe2: "Équipe C2", score1: null, score2: null },
-        { journee: 1, date: "../01", equipe1: "Équipe C3", equipe2: "Équipe C4", score1: null, score2: null },
-        { journee: 1, date: "../01", equipe1: "Équipe C5", equipe2: "Équipe C6", score1: null, score2: null },
-        
-        { journee: 2, date: "../01", equipe1: "Équipe C1", equipe2: "Équipe C4", score1: null, score2: null },
-        { journee: 2, date: "../01", equipe1: "Équipe C2", equipe2: "Équipe C6", score1: null, score2: null },
-        { journee: 2, date: "../01", equipe1: "Équipe C3", equipe2: "Équipe C5", score1: null, score2: null },
-        
-        { journee: 3, date: "../01", equipe1: "Équipe C1", equipe2: "Équipe C6", score1: null, score2: null },
-        { journee: 3, date: "../01", equipe1: "Équipe C2", equipe2: "Équipe C3", score1: null, score2: null },
-        { journee: 3, date: "../01", equipe1: "Équipe C4", equipe2: "Équipe C5", score1: null, score2: null },
-        
-        { journee: 4, date: "../01", equipe1: "Équipe C1", equipe2: "Équipe C5", score1: null, score2: null },
-        { journee: 4, date: "../01", equipe1: "Équipe C2", equipe2: "Équipe C4", score1: null, score2: null },
-        { journee: 4, date: "../01", equipe1: "Équipe C3", equipe2: "Équipe C6", score1: null, score2: null },
-        
-        { journee: 5, date: "../01", equipe1: "Équipe C1", equipe2: "Équipe C3", score1: null, score2: null },
-        { journee: 5, date: "../01", equipe1: "Équipe C2", equipe2: "Équipe C5", score1: null, score2: null },
-        { journee: 5, date: "../01", equipe1: "Équipe C4", equipe2: "Équipe C6", score1: null, score2: null }
-      ]
-    },
-    {
-      nom: "D",
-      equipes: [
-        { nom: "Équipe D1", capitaine: "Joueur 1", joueurs: ["Joueur 1", "Joueur 2", "Joueur 3"] },
-        { nom: "Équipe D2", capitaine: "Joueur 4", joueurs: ["Joueur 4", "Joueur 5", "Joueur 6"] },
-        { nom: "Équipe D3", capitaine: "Joueur 7", joueurs: ["Joueur 7", "Joueur 8", "Joueur 9"] },
-        { nom: "Équipe D4", capitaine: "Joueur 10", joueurs: ["Joueur 10", "Joueur 11", "Joueur 12"] },
-        { nom: "Équipe D5", capitaine: "Joueur 13", joueurs: ["Joueur 13", "Joueur 14", "Joueur 15"] },
-        { nom: "Équipe D6", capitaine: "Joueur 16", joueurs: ["Joueur 16", "Joueur 17", "Joueur 18"] }
-      ],
-      matchs: [
-        // Exemples : à remplacer par les vrais matchs
-        { journee: 1, date: "../01", equipe1: "Équipe D1", equipe2: "Équipe D2", score1: null, score2: null },
-        { journee: 1, date: "../01", equipe1: "Équipe D3", equipe2: "Équipe D4", score1: null, score2: null },
-        { journee: 1, date: "../01", equipe1: "Équipe D5", equipe2: "Équipe D6", score1: null, score2: null },
-        
-        { journee: 2, date: "../01", equipe1: "Équipe D1", equipe2: "Équipe D4", score1: null, score2: null },
-        { journee: 2, date: "../01", equipe1: "Équipe D2", equipe2: "Équipe D6", score1: null, score2: null },
-        { journee: 2, date: "../01", equipe1: "Équipe D3", equipe2: "Équipe D5", score1: null, score2: null },
-        
-        { journee: 3, date: "../01", equipe1: "Équipe D1", equipe2: "Équipe D6", score1: null, score2: null },
-        { journee: 3, date: "../01", equipe1: "Équipe D2", equipe2: "Équipe D3", score1: null, score2: null },
-        { journee: 3, date: "../01", equipe1: "Équipe D4", equipe2: "Équipe D5", score1: null, score2: null },
-      
-        { journee: 4, date: "../01", equipe1: "Équipe D1", equipe2: "Équipe D5", score1: null, score2: null },
-        { journee: 4, date: "../01", equipe1: "Équipe D2", equipe2: "Équipe D4", score1: null, score2: null },
-        { journee: 4, date: "../01", equipe1: "Équipe D3", equipe2: "Équipe D6", score1: null, score2: null },
-  
-        { journee: 5, date: "../01", equipe1: "Équipe D1", equipe2: "Équipe D3", score1: null, score2: null },
-        { journee: 5, date: "../01", equipe1: "Équipe D2", equipe2: "Équipe D5", score1: null, score2: null },
-        { journee: 5, date: "../01", equipe1: "Équipe D4", equipe2: "Équipe D6", score1: null, score2: null }
       ]
     }
   ]
