@@ -56,7 +56,8 @@ const LIGUE = {
         { nom: "LES COPAINGS", logo: "logo/logoLesCopaings.png", capitaine: "Gaétan", joueurs: ["Gaétan", "Rico", "Trozer", "Neezko", "Kylian"] },
         { nom: "Team BSK G", logo: "logo/logoBSK.png", capitaine: "flofgi", joueurs: ["flofgi", "gabindeutroa", "redaiz"] },
         { nom: "Nyxora Esport", capitaine: "Joueur 13", joueurs: ["Joueur 13", "Joueur 14", "Joueur 15"] },
-        { nom: "Saint Vergeron", capitaine: "Fightfears", joueurs: ["Fightfears", "Hardaxis", "Tempx_909"] }
+        { nom: "Saint Vergeron", capitaine: "Fightfears", joueurs: ["Fightfears", "Hardaxis", "Tempx_909"] },
+        { nom: "TEAM BNB", logo: "logo/logoBNB.png", capitaine: "TheWoo", joueurs: ["TheWoo", "Trustts", "Bader"] }
       ],
       matchs: [
         // Exemples : à remplacer par les vrais matchs
