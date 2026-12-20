@@ -23,7 +23,8 @@ const LIGUE = {
         { nom: "K-team", logo: "logo/logoKteam.png", capitaine: "NeKom", joueurs: ["NeKom", "Sogaxi", "Let_me_do_it47"] },
         { nom: "Nitro team", logo: "logo/logoNitroTeam.png", capitaine: "Neyt", joueurs: ["Neyt", "Fly", "Steloos", "LoHic_Geff"] },
         { nom: "Team Ascend", logo: "logo/logoAscend.png", capitaine: "Matimat", joueurs: ["Matimat", "Yama", "Joxalss "] },
-        { nom: "Team MRL", logo: "logo/logoMRL.png", capitaine: "SlowzyVx", joueurs: ["SlowzyVx", "Imperial", "Charlou"] }
+        { nom: "Team MRL", logo: "logo/logoMRL.png", capitaine: "SlowzyVx", joueurs: ["SlowzyVx", "Imperial", "Charlou"] },
+        { nom: "La Convergence", logo: "logo/logoConvergence.png", capitaine: "Snoko", joueurs: ["Snoko", "Elyxoyt", "Ouzdy"] }
       ],
       matchs: [
         // Exemples : à remplacer par les vrais matchs
