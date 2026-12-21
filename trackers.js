@@ -2,6 +2,8 @@
 // Le pseudo doit être écrit comme dans data.js. Sans entrée ici, pas de lien.
 const TRACKERS = {
   "VexusBenj": "https://rocketleague.tracker.network/rocket-league/profile/epic/VexusBenj/overview",
+  "Neyoh": "https://rocketleague.tracker.network/rocket-league/profile/epic/neyoh/overview",
+  "Warm_Kast": "https://rocketleague.tracker.network/rocket-league/profile/epic/Warm_Kast/overview"
   "trkz": "https://rocketleague.tracker.network/rocket-league/profile/epic/trkz./overview",
   "Gropic": "https://rocketleague.tracker.network/rocket-league/profile/epic/Gropic/overview",
   "Raiiko": "https://rocketleague.tracker.network/rocket-league/profile/epic/EXA_Raiiko/overview",
@@ -26,7 +28,30 @@ const TRACKERS = {
   "Snoko": "https://rocketleague.tracker.network/rocket-league/profile/epic/Snoko_79/overview",
   "Elyxoyt": "https://rocketleague.tracker.network/rocket-league/profile/epic/Elyxo%20YT/overview",
   "axiemm": "https://rocketleague.tracker.network/rocket-league/profile/epic/axiemm08/overview",
-  "Ouzdy": "https://rocketleague.tracker.network/rocket-league/profile/epic/Ouzdy/overview"
+  "Ouzdy": "https://rocketleague.tracker.network/rocket-league/profile/epic/Ouzdy/overview",
+  
+  "Fdanme": "https://rocketleague.tracker.network/rocket-league/profile/epic/FdAnme/overview",
+  "Lord": "https://rocketleague.tracker.network/rocket-league/profile/epic/Roshidere_lover/overview",
+  "fr_kempo": "https://rocketleague.tracker.network/rocket-league/profile/epic/fr_Kempo/overview",
+  "Eatex": "https://rocketleague.tracker.network/rocket-league/profile/epic/Eatex_/overview",
+  "hirovega00": "https://rocketleague.tracker.network/rocket-league/profile/epic/fusée%20ya%20mboka/overview",
+  "corveeras__": "https://rocketleague.tracker.network/rocket-league/profile/epic/iCorveeRAS/overview",
+  "KC_Euclase": "https://rocketleague.tracker.network/rocket-league/profile/epic/KC_Euclase/overview",
+  "Gaétan": "https://rocketleague.tracker.network/rocket-league/profile/epic/BL%20Gaé/overview",
+  "Rico": "https://rocketleague.tracker.network/rocket-league/profile/epic/Rico_cmoi/overview",
+  "Trozer": "https://rocketleague.tracker.network/rocket-league/profile/epic/FlakyCheetah543/overview",
+  "Neezko": "https://rocketleague.tracker.network/rocket-league/profile/epic/Neezko/overview",
+  "Kylian": "https://rocketleague.tracker.network/rocket-league/profile/epic/kylian1013/overview",
+  "flofgi": "https://rocketleague.tracker.network/rocket-league/profile/epic/flofgi/overview",
+  "gabindeutroa": "https://rocketleague.tracker.network/rocket-league/profile/epic/Prout%20Sanglant/overview",
+  "redaiz": "https://rocketleague.tracker.network/rocket-league/profile/epic/RedaiZ_-/overview",
+  "Fightfears": "https://rocketleague.tracker.network/rocket-league/profile/epic/Fightfears/overview",
+  "Hardaxis": "https://rocketleague.tracker.network/rocket-league/profile/epic/Hardaxis/overview",
+  "Tempx_909": "https://rocketleague.tracker.network/rocket-league/profile/psn/Tempx_909/overview",
+  "TheWoo": "https://rocketleague.tracker.network/rocket-league/profile/epic/TheWoo9/overview",
+  "Trustts": "https://rocketleague.tracker.network/rocket-league/profile/epic/Trustts/overview",
+  "Bader": "https://rocketleague.tracker.network/rocket-league/profile/epic/Bader_690/overview",
+  
 };
 
 // Renvoie le pseudo, sous forme de lien si le joueur a un tracker.
