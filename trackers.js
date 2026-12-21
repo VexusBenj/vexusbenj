@@ -7,6 +7,7 @@ const TRACKERS = {
   "Raiiko": "https://rocketleague.tracker.network/rocket-league/profile/epic/EXA_Raiiko/overview",
   "Kana": "https://rocketleague.tracker.network/rocket-league/profile/epic/Kana%E1%BA%A1/overview",
   "wtfaddicted": "https://rocketleague.tracker.network/rocket-league/profile/epic/wtfaddicted/overview",
+  "razec": "https://rocketleague.tracker.network/rocket-league/profile/epic/Razec._/overview",
   "FlyrzZz": "https://rocketleague.tracker.network/rocket-league/profile/epic/FlyrzZz/overview",
   "STI_Yannou": "https://rocketleague.tracker.network/rocket-league/profile/epic/STI_Yannou/overview",
   "NeKom": "https://rocketleague.tracker.network/rocket-league/profile/epic/Nekom-/overview",
