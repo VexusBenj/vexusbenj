@@ -3,7 +3,7 @@
 const TRACKERS = {
   "VexusBenj": "https://rocketleague.tracker.network/rocket-league/profile/epic/VexusBenj/overview",
   "Neyoh": "https://rocketleague.tracker.network/rocket-league/profile/epic/neyoh/overview",
-  "Warm_Kast": "https://rocketleague.tracker.network/rocket-league/profile/epic/Warm_Kast/overview"
+  "Warm_Kast": "https://rocketleague.tracker.network/rocket-league/profile/epic/Warm_Kast/overview",
   "trkz": "https://rocketleague.tracker.network/rocket-league/profile/epic/trkz./overview",
   "Gropic": "https://rocketleague.tracker.network/rocket-league/profile/epic/Gropic/overview",
   "Raiiko": "https://rocketleague.tracker.network/rocket-league/profile/epic/EXA_Raiiko/overview",
