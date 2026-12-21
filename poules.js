@@ -97,7 +97,7 @@ function afficherEquipes(poule) {
   poule.equipes.forEach(e => {
     const liste = el("ul");
     e.joueurs.forEach(nom => {
-      const li = el("li", null, nom);
+      const li = el("li", null, nomJoueur(nom));
       if (nom === e.capitaine) li.append(el("span", "cap", "capitaine"));
       liste.append(li);
     });
