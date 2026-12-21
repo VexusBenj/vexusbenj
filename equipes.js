@@ -30,19 +30,21 @@ function carteEquipe(equipe, nomPoule) {
     ? joueurs.map(joueur => {
         const estCap = joueur === equipe.capitaine;
         return el("li", null,
-          joueur,
+          nomJoueur(joueur),
           estCap ? el("span", "cap", " CAP") : null
         );
       })
     : [el("li", "vide", "Joueurs non renseignés")];
 
-  const lien = el("a", "carte-equipe", visuel,
-    el("h3", null, equipe.nom),
+  const titre = el("a", "lien-poule", equipe.nom);
+  titre.href = "poules.html#" + nomPoule;
+
+  // La carte n'est plus un <a> : on ne peut pas imbriquer les liens tracker dedans.
+  return el("div", "carte-equipe", visuel,
+    el("h3", null, titre),
     el("p", "poule-tag", "Poule " + nomPoule),
     el("ul", "joueurs-equipe", ...itemsJoueurs)
   );
-  lien.href = "poules.html#" + nomPoule;
-  return lien;
 }
 
 const toutes = [];
