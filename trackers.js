@@ -29,7 +29,6 @@ const TRACKERS = {
   "Elyxoyt": "https://rocketleague.tracker.network/rocket-league/profile/epic/Elyxo%20YT/overview",
   "axiemm": "https://rocketleague.tracker.network/rocket-league/profile/epic/axiemm08/overview",
   "Ouzdy": "https://rocketleague.tracker.network/rocket-league/profile/epic/Ouzdy/overview",
-  
   "Fdanme": "https://rocketleague.tracker.network/rocket-league/profile/epic/FdAnme/overview",
   "Lord": "https://rocketleague.tracker.network/rocket-league/profile/epic/Roshidere_lover/overview",
   "fr_kempo": "https://rocketleague.tracker.network/rocket-league/profile/epic/fr_Kempo/overview",
@@ -50,8 +49,7 @@ const TRACKERS = {
   "Tempx_909": "https://rocketleague.tracker.network/rocket-league/profile/psn/Tempx_909/overview",
   "TheWoo": "https://rocketleague.tracker.network/rocket-league/profile/epic/TheWoo9/overview",
   "Trustts": "https://rocketleague.tracker.network/rocket-league/profile/epic/Trustts/overview",
-  "Bader": "https://rocketleague.tracker.network/rocket-league/profile/epic/Bader_690/overview",
-  
+  "Bader": "https://rocketleague.tracker.network/rocket-league/profile/epic/Bader_690/overview"
 };
 
 // Renvoie le pseudo, sous forme de lien si le joueur a un tracker.
