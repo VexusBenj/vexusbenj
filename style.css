@@ -119,6 +119,11 @@ footer { border-top: 1px solid var(--ligne); padding: 2rem 0; color: var(--discr
 .carte-equipe { display: block; text-align: center; text-decoration: none; color: var(--texte); background: var(--panneau); padding: 1.5rem 1rem; border-top: 4px solid var(--bleu); }
 .carte-equipe:nth-child(even) { border-top-color: var(--orange); }
 .carte-equipe:hover { background: #1d2558; }
+.carte-equipe { position: relative; }
+.lien-poule { color: inherit; text-decoration: none; }
+.lien-poule::after { content: ""; position: absolute; inset: 0; } /* toute la carte reste cliquable */
+.tracker { position: relative; z-index: 1; color: inherit; text-underline-offset: 3px; }
+.tracker:hover { color: var(--orange); }
 .carte-equipe h3 { font-size: 1.4rem; margin: .8rem 0 .2rem; }
 .carte-equipe p { margin: 0; }
 .logo-equipe, .logo-vide { width: 110px; height: 110px; margin: 0 auto; border-radius: 50%; }
