@@ -18,13 +18,13 @@ const LIGUE = {
       nom: "A",
       equipes: [
         { nom: "GOD1N 1", logo: "logo/logoGOD1.png", capitaine: "VexusBenj", joueurs: ["VexusBenj", " Neyoh", "Warm_Kast"] },
-        { nom: "EXALTIA GTR", logo : "logo/logoExaltia.png", capitaine: "trkz", joueurs: ["trkz", "Gropic", "Raiiko"] },
-        { nom: "Austral", logo: "logo/logoAustral.png", capitaine: "Kana", joueurs: ["Kana", "wtfaddicted", "razec", "FlyrzZz", "STI_Yannou"] },
-        { nom: "K-team", logo: "logo/logoKteam.png", capitaine: "NeKom", joueurs: ["NeKom", "Sogaxi", "Let_me_do_it47","Minatooo"] },
-        { nom: "Nitro team", logo: "logo/logoNitroTeam.png", capitaine: "Neyt", joueurs: ["Neyt", "Fly", "Steloos", "LoHic_Geff"] },
-        { nom: "Team Ascend", logo: "logo/logoAscend.png", capitaine: "Matimat", joueurs: ["Matimat", "Yama", "Joxalss"] },
         { nom: "Team MRL", logo: "logo/logoMRL.png", capitaine: "SlowzyVx", joueurs: ["SlowzyVx", "Imperial", "Charlou"] },
-        { nom: "La Convergence", logo: "logo/logoConvergence.png", capitaine: "Snoko", joueurs: ["Snoko", "Elyxoyt", "axiemm", "Ouzdy"] }
+        { nom: "Seleciao", capitaine: "Eatex", joueurs: ["Eatex", "hirovega00", "corveeras__","KC_Euclase"] },
+        { nom: "Space Corp", logo: "logo/logoSpaceCorp.png", capitaine: "Neolio_", joueurs: ["Neolio_", "4.z.o.r", "S7KH."] },
+        { nom: "K-team", logo: "logo/logoKteam.png", capitaine: "NeKom", joueurs: ["NeKom", "Sogaxi", "Let_me_do_it47","Minatooo"] },
+        { nom: "TEAM BNB", logo: "logo/logoBNB.png", capitaine: "TheWoo", joueurs: ["TheWoo", "Trustts", "Bader"] },
+        { nom: "Team Ascend", logo: "logo/logoAscend.png", capitaine: "Matimat", joueurs: ["Matimat", "Yama", "Joxalss"] },
+        { nom: "Saint Vergeron", capitaine: "Fightfears", joueurs: ["Fightfears", "Hardaxis", "Tempx_909"] }
       ],
       matchs: [
         // Exemples : à remplacer par les vrais matchs
@@ -52,13 +52,13 @@ const LIGUE = {
     {
       nom: "B",
       equipes: [
-        { nom: "GOD1N 2", logo: "logo/logoGOD1.png", capitaine: "Fdanme", joueurs: ["Fdanme", "Lord", "fr_kempo"] },
-        { nom: "Seleciao", capitaine: "Eatex", joueurs: ["Eatex", "hirovega00", "corveeras__","KC_Euclase"] },
-        { nom: "LES COPAINGS", logo: "logo/logoLesCopaings.png", capitaine: "Gaétan", joueurs: ["Gaétan", "Rico", "Trozer", "Neezko", "Kylian"] },
+        { nom: "Nitro team", logo: "logo/logoNitroTeam.png", capitaine: "Neyt", joueurs: ["Neyt", "Fly", "Steloos", "LoHic_Geff"] },
+        { nom: "Austral", logo: "logo/logoAustral.png", capitaine: "Kana", joueurs: ["Kana", "wtfaddicted", "razec", "FlyrzZz", "STI_Yannou"] },
         { nom: "Team BSK G", logo: "logo/logoBSK.png", capitaine: "flofgi", joueurs: ["flofgi", "gabindeutroa", "redaiz"] },
-        { nom: "Space Corp", logo: "logo/logoSpaceCorp.png", capitaine: "Neolio_", joueurs: ["Neolio_", "4.z.o.r", "S7KH."] },
-        { nom: "Saint Vergeron", capitaine: "Fightfears", joueurs: ["Fightfears", "Hardaxis", "Tempx_909"] },
-        { nom: "TEAM BNB", logo: "logo/logoBNB.png", capitaine: "TheWoo", joueurs: ["TheWoo", "Trustts", "Bader"] }
+        { nom: "EXALTIA GTR", logo : "logo/logoExaltia.png", capitaine: "trkz", joueurs: ["trkz", "Gropic", "Raiiko"] },
+        { nom: "La Convergence", logo: "logo/logoConvergence.png", capitaine: "Snoko", joueurs: ["Snoko", "Elyxoyt", "axiemm", "Ouzdy"] },
+        { nom: "GOD1N 2", logo: "logo/logoGOD1.png", capitaine: "Fdanme", joueurs: ["Fdanme", "Lord", "fr_kempo"] },
+        { nom: "LES COPAINGS", logo: "logo/logoLesCopaings.png", capitaine: "Gaétan", joueurs: ["Gaétan", "Rico", "Trozer", "Neezko", "Kylian"] }
       ],
       matchs: [
         // Exemples : à remplacer par les vrais matchs
