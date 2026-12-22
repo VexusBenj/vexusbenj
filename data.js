@@ -24,6 +24,7 @@ const LIGUE = {
         { nom: "K-team", logo: "logo/logoKteam.png", capitaine: "NeKom", joueurs: ["NeKom", "Sogaxi", "Let_me_do_it47","Minatooo"] },
         { nom: "TEAM BNB", logo: "logo/logoBNB.png", capitaine: "TheWoo", joueurs: ["TheWoo", "Trustts", "Bader"] },
         { nom: "Team Ascend", logo: "logo/logoAscend.png", capitaine: "Matimat", joueurs: ["Matimat", "Yama", "Joxalss"] },
+        { nom: "Venaath", capitaine: "Noldunnn", joueurs: ["Noldunnn", "Kataa.", "SawnneyL"] },
         { nom: "Saint Vergeron", capitaine: "Fightfears", joueurs: ["Fightfears", "Hardaxis", "Tempx_909"] }
       ],
       matchs: [
