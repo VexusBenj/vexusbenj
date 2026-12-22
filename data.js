@@ -56,7 +56,7 @@ const LIGUE = {
         { nom: "Seleciao", capitaine: "Eatex", joueurs: ["Eatex", "hirovega00", "corveeras__","KC_Euclase"] },
         { nom: "LES COPAINGS", logo: "logo/logoLesCopaings.png", capitaine: "Gaétan", joueurs: ["Gaétan", "Rico", "Trozer", "Neezko", "Kylian"] },
         { nom: "Team BSK G", logo: "logo/logoBSK.png", capitaine: "flofgi", joueurs: ["flofgi", "gabindeutroa", "redaiz"] },
-        { nom: "Nyxora Esport", capitaine: "Joueur 13", joueurs: ["Joueur 13", "Joueur 14", "Joueur 15"] },
+        { nom: "Space Corp", logo: "logo/logoSpaceCorp.png", capitaine: "Neolio_", joueurs: ["Neolio_", "4.z.o.r", "S7KH."] },
         { nom: "Saint Vergeron", capitaine: "Fightfears", joueurs: ["Fightfears", "Hardaxis", "Tempx_909"] },
         { nom: "TEAM BNB", logo: "logo/logoBNB.png", capitaine: "TheWoo", joueurs: ["TheWoo", "Trustts", "Bader"] }
       ],
