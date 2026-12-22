@@ -11,7 +11,7 @@
 // ============================================================
 
 const LIGUE = {
-  pointsVictoire: 1, // points gagnés pour une victoire (défaite = 0)
+  pointsVictoire: 1,
 
   poules: [
     {
@@ -27,26 +27,47 @@ const LIGUE = {
         { nom: "Saint Vergeron", capitaine: "Fightfears", joueurs: ["Fightfears", "Hardaxis", "Tempx_909"] }
       ],
       matchs: [
-        // Exemples : à remplacer par les vrais matchs
-        { journee: 1, date: "../01", equipe1: "Équipe A1", equipe2: "Équipe A2", score1: null, score2: null },
-        { journee: 1, date: "../01", equipe1: "Équipe A3", equipe2: "Équipe A4", score1: null, score2: null },
-        { journee: 1, date: "../01", equipe1: "Équipe A5", equipe2: "Équipe A6", score1: null, score2: null },
-        
-        { journee: 2, date: "../01", equipe1: "Équipe A1", equipe2: "Équipe A4", score1: null, score2: null },
-        { journee: 2, date: "../01", equipe1: "Équipe A2", equipe2: "Équipe A6", score1: null, score2: null },
-        { journee: 2, date: "../01", equipe1: "Équipe A3", equipe2: "Équipe A5", score1: null, score2: null },
-        
-        { journee: 3, date: "../01", equipe1: "Équipe A1", equipe2: "Équipe A6", score1: null, score2: null },
-        { journee: 3, date: "../01", equipe1: "Équipe A2", equipe2: "Équipe A3", score1: null, score2: null },
-        { journee: 3, date: "../01", equipe1: "Équipe A4", equipe2: "Équipe A5", score1: null, score2: null },
-        
-        { journee: 4, date: "../01", equipe1: "Équipe A1", equipe2: "Équipe A5", score1: null, score2: null },
-        { journee: 4, date: "../01", equipe1: "Équipe A2", equipe2: "Équipe A4", score1: null, score2: null },
-        { journee: 4, date: "../01", equipe1: "Équipe A3", equipe2: "Équipe A6", score1: null, score2: null },
-        
-        { journee: 5, date: "../01", equipe1: "Équipe A1", equipe2: "Équipe A3", score1: null, score2: null },
-        { journee: 5, date: "../01", equipe1: "Équipe A2", equipe2: "Équipe A5", score1: null, score2: null },
-        { journee: 5, date: "../01", equipe1: "Équipe A4", equipe2: "Équipe A6", score1: null, score2: null }
+        // SEMAINE 1
+        { journee: 1, date: "../01", equipe1: "GOD1N 1", equipe2: "Saint Vergeron", score1: null, score2: null },
+        { journee: 1, date: "../01", equipe1: "Team MRL", equipe2: "Team Ascend", score1: null, score2: null },
+        { journee: 1, date: "../01", equipe1: "Seleciao", equipe2: "TEAM BNB", score1: null, score2: null },
+        { journee: 1, date: "../01", equipe1: "Space Corp", equipe2: "K-team", score1: null, score2: null },
+
+        // SEMAINE 2
+        { journee: 2, date: "../01", equipe1: "GOD1N 1", equipe2: "Team Ascend", score1: null, score2: null },
+        { journee: 2, date: "../01", equipe1: "Saint Vergeron", equipe2: "TEAM BNB", score1: null, score2: null },
+        { journee: 2, date: "../01", equipe1: "Team MRL", equipe2: "K-team", score1: null, score2: null },
+        { journee: 2, date: "../01", equipe1: "Seleciao", equipe2: "Space Corp", score1: null, score2: null },
+
+        // SEMAINE 3
+        { journee: 3, date: "../01", equipe1: "GOD1N 1", equipe2: "TEAM BNB", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "Team Ascend", equipe2: "K-team", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "Saint Vergeron", equipe2: "Space Corp", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "Team MRL", equipe2: "Seleciao", score1: null, score2: null },
+
+        // SEMAINE 4
+        { journee: 4, date: "../01", equipe1: "GOD1N 1", equipe2: "K-team", score1: null, score2: null },
+        { journee: 4, date: "../01", equipe1: "TEAM BNB", equipe2: "Space Corp", score1: null, score2: null },
+        { journee: 4, date: "../01", equipe1: "Team Ascend", equipe2: "Seleciao", score1: null, score2: null },
+        { journee: 4, date: "../01", equipe1: "Saint Vergeron", equipe2: "Team MRL", score1: null, score2: null },
+
+        // SEMAINE 5
+        { journee: 5, date: "../01", equipe1: "GOD1N 1", equipe2: "Space Corp", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "K-team", equipe2: "Seleciao", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "TEAM BNB", equipe2: "Team MRL", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "Team Ascend", equipe2: "Saint Vergeron", score1: null, score2: null },
+
+        // SEMAINE 6
+        { journee: 6, date: "../01", equipe1: "GOD1N 1", equipe2: "Seleciao", score1: null, score2: null },
+        { journee: 6, date: "../01", equipe1: "Space Corp", equipe2: "Team MRL", score1: null, score2: null },
+        { journee: 6, date: "../01", equipe1: "K-team", equipe2: "Saint Vergeron", score1: null, score2: null },
+        { journee: 6, date: "../01", equipe1: "TEAM BNB", equipe2: "Team Ascend", score1: null, score2: null },
+
+        // SEMAINE 7
+        { journee: 7, date: "../01", equipe1: "GOD1N 1", equipe2: "Team MRL", score1: null, score2: null },
+        { journee: 7, date: "../01", equipe1: "Seleciao", equipe2: "Saint Vergeron", score1: null, score2: null },
+        { journee: 7, date: "../01", equipe1: "Space Corp", equipe2: "Team Ascend", score1: null, score2: null },
+        { journee: 7, date: "../01", equipe1: "K-team", equipe2: "TEAM BNB", score1: null, score2: null }
       ]
     },
     {
@@ -61,26 +82,40 @@ const LIGUE = {
         { nom: "LES COPAINGS", logo: "logo/logoLesCopaings.png", capitaine: "Gaétan", joueurs: ["Gaétan", "Rico", "Trozer", "Neezko", "Kylian"] }
       ],
       matchs: [
-        // Exemples : à remplacer par les vrais matchs
-        { journee: 1, date: "../01", equipe1: "Équipe B1", equipe2: "Équipe B2", score1: null, score2: null },
-        { journee: 1, date: "../01", equipe1: "Équipe B3", equipe2: "Équipe B4", score1: null, score2: null },
-        { journee: 1, date: "../01", equipe1: "Équipe B5", equipe2: "Équipe B6", score1: null, score2: null },
-        
-        { journee: 2, date: "../01", equipe1: "Équipe B1", equipe2: "Équipe B4", score1: null, score2: null },
-        { journee: 2, date: "../01", equipe1: "Équipe B2", equipe2: "Équipe B6", score1: null, score2: null },
-        { journee: 2, date: "../01", equipe1: "Équipe B3", equipe2: "Équipe B5", score1: null, score2: null },
-        
-        { journee: 3, date: "../01", equipe1: "Équipe B1", equipe2: "Équipe B6", score1: null, score2: null },
-        { journee: 3, date: "../01", equipe1: "Équipe B2", equipe2: "Équipe B3", score1: null, score2: null },
-        { journee: 3, date: "../01", equipe1: "Équipe B4", equipe2: "Équipe B5", score1: null, score2: null },
-        
-        { journee: 4, date: "../01", equipe1: "Équipe B1", equipe2: "Équipe B5", score1: null, score2: null },
-        { journee: 4, date: "../01", equipe1: "Équipe B2", equipe2: "Équipe B4", score1: null, score2: null },
-        { journee: 4, date: "../01", equipe1: "Équipe B3", equipe2: "Équipe B6", score1: null, score2: null },
-        
-        { journee: 5, date: "../01", equipe1: "Équipe B1", equipe2: "Équipe B3", score1: null, score2: null },
-        { journee: 5, date: "../01", equipe1: "Équipe B2", equipe2: "Équipe B5", score1: null, score2: null },
-        { journee: 5, date: "../01", equipe1: "Équipe B4", equipe2: "Équipe B6", score1: null, score2: null }
+        // SEMAINE 1
+        { journee: 1, date: "../01", equipe1: "Austral", equipe2: "Team BSK G", score1: null, score2: null },
+        { journee: 1, date: "../01", equipe1: "Nitro team", equipe2: "LES COPAINGS", score1: null, score2: null },
+        { journee: 1, date: "../01", equipe1: "La Convergence", equipe2: "GOD1N 2", score1: null, score2: null },
+
+        // SEMAINE 2
+        { journee: 2, date: "../01", equipe1: "EXALTIA GTR", equipe2: "Team BSK G", score1: null, score2: null },
+        { journee: 2, date: "../01", equipe1: "Austral", equipe2: "GOD1N 2", score1: null, score2: null },
+        { journee: 2, date: "../01", equipe1: "Nitro team", equipe2: "La Convergence", score1: null, score2: null },
+
+        // SEMAINE 3
+        { journee: 3, date: "../01", equipe1: "EXALTIA GTR", equipe2: "LES COPAINGS", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "Team BSK G", equipe2: "GOD1N 2", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "Austral", equipe2: "Nitro team", score1: null, score2: null },
+
+        // SEMAINE 4
+        { journee: 4, date: "../01", equipe1: "EXALTIA GTR", equipe2: "GOD1N 2", score1: null, score2: null },
+        { journee: 4, date: "../01", equipe1: "LES COPAINGS", equipe2: "La Convergence", score1: null, score2: null },
+        { journee: 4, date: "../01", equipe1: "Team BSK G", equipe2: "Nitro team", score1: null, score2: null },
+
+        // SEMAINE 5
+        { journee: 5, date: "../01", equipe1: "EXALTIA GTR", equipe2: "La Convergence", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "GOD1N 2", equipe2: "Nitro team", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "LES COPAINGS", equipe2: "Austral", score1: null, score2: null },
+
+        // SEMAINE 6
+        { journee: 6, date: "../01", equipe1: "EXALTIA GTR", equipe2: "Nitro team", score1: null, score2: null },
+        { journee: 6, date: "../01", equipe1: "La Convergence", equipe2: "Austral", score1: null, score2: null },
+        { journee: 6, date: "../01", equipe1: "LES COPAINGS", equipe2: "Team BSK G", score1: null, score2: null },
+
+        // SEMAINE 7
+        { journee: 7, date: "../01", equipe1: "EXALTIA GTR", equipe2: "Austral", score1: null, score2: null },
+        { journee: 7, date: "../01", equipe1: "La Convergence", equipe2: "Team BSK G", score1: null, score2: null },
+        { journee: 7, date: "../01", equipe1: "GOD1N 2", equipe2: "LES COPAINGS", score1: null, score2: null }
       ]
     }
   ]
