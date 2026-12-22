@@ -28,7 +28,7 @@ const LIGUE = {
       ],
       matchs: [
         // SEMAINE 1
-        { journee: 1, date: "../01", equipe1: "GOD1N 1", equipe2: "Saint Vergeron", score1: null, score2: null },
+        { journee: 1, date: "04-10/01", equipe1: "GOD1N 1", equipe2: "Saint Vergeron", score1: null, score2: null },
         { journee: 1, date: "../01", equipe1: "Team MRL", equipe2: "Team Ascend", score1: null, score2: null },
         { journee: 1, date: "../01", equipe1: "Seleciao", equipe2: "TEAM BNB", score1: null, score2: null },
         { journee: 1, date: "../01", equipe1: "Space Corp", equipe2: "K-team", score1: null, score2: null },
