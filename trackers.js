@@ -53,7 +53,10 @@ const TRACKERS = {
   "Neolio_": "https://rocketleague.tracker.network/rocket-league/profile/epic/Neolio_/overview",
   "4.z.o.r": "https://rocketleague.tracker.network/rocket-league/profile/epic/4.Z.O.R/overview",
   "S7KH.": "https://rocketleague.tracker.network/rocket-league/profile/epic/S7KH./overview",
-  "Minatooo" : "https://rocketleague.tracker.network/rocket-league/profile/psn/neyckox_minato/overview"
+  "Minatooo" : "https://rocketleague.tracker.network/rocket-league/profile/psn/neyckox_minato/overview",
+  "Noldunnn": "https://rocketleague.tracker.network/rocket-league/profile/epic/Noldunnn/overview",
+  "Kataa.": "https://rocketleague.tracker.network/rocket-league/profile/epic/VTH%20Kataa./overview",
+  "SawnneyL" : "https://rocketleague.tracker.network/rocket-league/profile/epic/SawnnneyL/overview"
 };
 
 // Renvoie le pseudo, sous forme de lien si le joueur a un tracker.
