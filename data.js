@@ -29,46 +29,58 @@ const LIGUE = {
       ],
       matchs: [
         // SEMAINE 1
-        { journee: 1, date: "04-10/01", equipe1: "GOD1N 1", equipe2: "Saint Vergeron", score1: null, score2: null },
-        { journee: 1, date: "../01", equipe1: "Team MRL", equipe2: "Team Ascend", score1: null, score2: null },
-        { journee: 1, date: "../01", equipe1: "Seleciao", equipe2: "TEAM BNB", score1: null, score2: null },
-        { journee: 1, date: "../01", equipe1: "Space Corp", equipe2: "K-team", score1: null, score2: null },
+        { journee: 1, date: "04-10/01", equipe1: "Team MRL", equipe2: "Saint Vergeron", score1: null, score2: null },
+        { journee: 1, date: "../01", equipe1: "Seleciao", equipe2: "Venaath", score1: null, score2: null },
+        { journee: 1, date: "../01", equipe1: "Space Corp", equipe2: "Team Ascend", score1: null, score2: null },
+        { journee: 1, date: "../01", equipe1: "K-team", equipe2: "TEAM BNB", score1: null, score2: null },
 
         // SEMAINE 2
-        { journee: 2, date: "../01", equipe1: "GOD1N 1", equipe2: "Team Ascend", score1: null, score2: null },
-        { journee: 2, date: "../01", equipe1: "Saint Vergeron", equipe2: "TEAM BNB", score1: null, score2: null },
-        { journee: 2, date: "../01", equipe1: "Team MRL", equipe2: "K-team", score1: null, score2: null },
-        { journee: 2, date: "../01", equipe1: "Seleciao", equipe2: "Space Corp", score1: null, score2: null },
+        { journee: 2, date: "../01", equipe1: "Saint Vergeron", equipe2: "GOD1N 1", score1: null, score2: null },
+        { journee: 2, date: "../01", equipe1: "Team Ascend", equipe2: "Team MRL", score1: null, score2: null },
+        { journee: 2, date: "../01", equipe1: "TEAM BNB", equipe2: "Seleciao", score1: null, score2: null },
+        { journee: 2, date: "../01", equipe1: "K-team", equipe2: "Space Corp", score1: null, score2: null },
 
         // SEMAINE 3
-        { journee: 3, date: "../01", equipe1: "GOD1N 1", equipe2: "TEAM BNB", score1: null, score2: null },
-        { journee: 3, date: "../01", equipe1: "Team Ascend", equipe2: "K-team", score1: null, score2: null },
-        { journee: 3, date: "../01", equipe1: "Saint Vergeron", equipe2: "Space Corp", score1: null, score2: null },
-        { journee: 3, date: "../01", equipe1: "Team MRL", equipe2: "Seleciao", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "GOD1N 1", equipe2: "Venaath", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "Saint Vergeron", equipe2: "Team Ascend", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "Team MRL", equipe2: "K-team", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "Seleciao", equipe2: "Space Corp", score1: null, score2: null },
 
         // SEMAINE 4
-        { journee: 4, date: "../01", equipe1: "GOD1N 1", equipe2: "K-team", score1: null, score2: null },
-        { journee: 4, date: "../01", equipe1: "TEAM BNB", equipe2: "Space Corp", score1: null, score2: null },
-        { journee: 4, date: "../01", equipe1: "Team Ascend", equipe2: "Seleciao", score1: null, score2: null },
-        { journee: 4, date: "../01", equipe1: "Saint Vergeron", equipe2: "Team MRL", score1: null, score2: null },
+        { journee: 4, date: "../01", equipe1: "Team Ascend", equipe2: "GOD1N 1", score1: null, score2: null },
+        { journee: 4, date: "../01", equipe1: "TEAM BNB", equipe2: "Venaath", score1: null, score2: null },
+        { journee: 4, date: "../01", equipe1: "K-team", equipe2: "Saint Vergeron", score1: null, score2: null },
+        { journee: 4, date: "../01", equipe1: "Seleciao", equipe2: "Team MRL", score1: null, score2: null },
 
         // SEMAINE 5
-        { journee: 5, date: "../01", equipe1: "GOD1N 1", equipe2: "Space Corp", score1: null, score2: null },
-        { journee: 5, date: "../01", equipe1: "K-team", equipe2: "Seleciao", score1: null, score2: null },
-        { journee: 5, date: "../01", equipe1: "TEAM BNB", equipe2: "Team MRL", score1: null, score2: null },
-        { journee: 5, date: "../01", equipe1: "Team Ascend", equipe2: "Saint Vergeron", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "GOD1N 1", equipe2: "TEAM BNB", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "Team Ascend", equipe2: "K-team", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "Venaath", equipe2: "Space Corp", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "Saint Vergeron", equipe2: "Seleciao", score1: null, score2: null },
 
         // SEMAINE 6
-        { journee: 6, date: "../01", equipe1: "GOD1N 1", equipe2: "Seleciao", score1: null, score2: null },
-        { journee: 6, date: "../01", equipe1: "Space Corp", equipe2: "Team MRL", score1: null, score2: null },
-        { journee: 6, date: "../01", equipe1: "K-team", equipe2: "Saint Vergeron", score1: null, score2: null },
-        { journee: 6, date: "../01", equipe1: "TEAM BNB", equipe2: "Team Ascend", score1: null, score2: null },
+        { journee: 6, date: "../01", equipe1: "K-team", equipe2: "GOD1N 1", score1: null, score2: null },
+        { journee: 6, date: "../01", equipe1: "Space Corp", equipe2: "TEAM BNB", score1: null, score2: null },
+        { journee: 6, date: "../01", equipe1: "Seleciao", equipe2: "Team Ascend", score1: null, score2: null },
+        { journee: 6, date: "../01", equipe1: "Team MRL", equipe2: "Venaath", score1: null, score2: null },
 
         // SEMAINE 7
-        { journee: 7, date: "../01", equipe1: "GOD1N 1", equipe2: "Team MRL", score1: null, score2: null },
-        { journee: 7, date: "../01", equipe1: "Seleciao", equipe2: "Saint Vergeron", score1: null, score2: null },
-        { journee: 7, date: "../01", equipe1: "Space Corp", equipe2: "Team Ascend", score1: null, score2: null },
-        { journee: 7, date: "../01", equipe1: "K-team", equipe2: "TEAM BNB", score1: null, score2: null }
+        { journee: 7, date: "../01", equipe1: "GOD1N 1", equipe2: "Space Corp", score1: null, score2: null },
+        { journee: 7, date: "../01", equipe1: "K-team", equipe2: "Seleciao", score1: null, score2: null },
+        { journee: 7, date: "../01", equipe1: "TEAM BNB", equipe2: "Team MRL", score1: null, score2: null },
+        { journee: 7, date: "../01", equipe1: "Venaath", equipe2: "Saint Vergeron", score1: null, score2: null },
+
+        // SEMAINE 8
+        { journee: 8, date: "../01", equipe1: "Seleciao", equipe2: "GOD1N 1", score1: null, score2: null },
+        { journee: 8, date: "../01", equipe1: "Team MRL", equipe2: "Space Corp", score1: null, score2: null },
+        { journee: 8, date: "../01", equipe1: "Saint Vergeron", equipe2: "TEAM BNB", score1: null, score2: null },
+        { journee: 8, date: "../01", equipe1: "Venaath", equipe2: "Team Ascend", score1: null, score2: null },
+
+        // SEMAINE 9
+        { journee: 9, date: "../01", equipe1: "GOD1N 1", equipe2: "Team MRL", score1: null, score2: null },
+        { journee: 9, date: "../01", equipe1: "Space Corp", equipe2: "Saint Vergeron", score1: null, score2: null },
+        { journee: 9, date: "../01", equipe1: "K-team", equipe2: "Venaath", score1: null, score2: null },
+        { journee: 9, date: "../01", equipe1: "TEAM BNB", equipe2: "Team Ascend", score1: null, score2: null }
       ]
     },
     {
@@ -85,39 +97,46 @@ const LIGUE = {
       ],
       matchs: [
         // SEMAINE 1
-        { journee: 1, date: "../01", equipe1: "Austral", equipe2: "Team BSK G", score1: null, score2: null },
-        { journee: 1, date: "../01", equipe1: "Nitro team", equipe2: "LES COPAINGS", score1: null, score2: null },
-        { journee: 1, date: "../01", equipe1: "La Convergence", equipe2: "GOD1N 2", score1: null, score2: null },
+        { journee: 1, date: "../01", equipe1: "Nitro team", equipe2: "RLC VESOUL", score1: null, score2: null },
+        { journee: 1, date: "../01", equipe1: "Austral", equipe2: "LES COPAINGS", score1: null, score2: null },
+        { journee: 1, date: "../01", equipe1: "Team BSK G", equipe2: "GOD1N 2", score1: null, score2: null },
+        { journee: 1, date: "../01", equipe1: "EXALTIA GTR", equipe2: "La Convergence", score1: null, score2: null },
 
         // SEMAINE 2
+        { journee: 2, date: "../01", equipe1: "LES COPAINGS", equipe2: "Nitro team", score1: null, score2: null },
+        { journee: 2, date: "../01", equipe1: "GOD1N 2", equipe2: "RLC VESOUL", score1: null, score2: null },
+        { journee: 2, date: "../01", equipe1: "La Convergence", equipe2: "Austral", score1: null, score2: null },
         { journee: 2, date: "../01", equipe1: "EXALTIA GTR", equipe2: "Team BSK G", score1: null, score2: null },
-        { journee: 2, date: "../01", equipe1: "Austral", equipe2: "GOD1N 2", score1: null, score2: null },
-        { journee: 2, date: "../01", equipe1: "Nitro team", equipe2: "La Convergence", score1: null, score2: null },
 
         // SEMAINE 3
-        { journee: 3, date: "../01", equipe1: "EXALTIA GTR", equipe2: "LES COPAINGS", score1: null, score2: null },
-        { journee: 3, date: "../01", equipe1: "Team BSK G", equipe2: "GOD1N 2", score1: null, score2: null },
-        { journee: 3, date: "../01", equipe1: "Austral", equipe2: "Nitro team", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "Nitro team", equipe2: "GOD1N 2", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "LES COPAINGS", equipe2: "La Convergence", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "RLC VESOUL", equipe2: "EXALTIA GTR", score1: null, score2: null },
+        { journee: 3, date: "../01", equipe1: "Austral", equipe2: "Team BSK G", score1: null, score2: null },
 
         // SEMAINE 4
+        { journee: 4, date: "../01", equipe1: "La Convergence", equipe2: "Nitro team", score1: null, score2: null },
         { journee: 4, date: "../01", equipe1: "EXALTIA GTR", equipe2: "GOD1N 2", score1: null, score2: null },
-        { journee: 4, date: "../01", equipe1: "LES COPAINGS", equipe2: "La Convergence", score1: null, score2: null },
-        { journee: 4, date: "../01", equipe1: "Team BSK G", equipe2: "Nitro team", score1: null, score2: null },
+        { journee: 4, date: "../01", equipe1: "Team BSK G", equipe2: "LES COPAINGS", score1: null, score2: null },
+        { journee: 4, date: "../01", equipe1: "Austral", equipe2: "RLC VESOUL", score1: null, score2: null },
 
         // SEMAINE 5
-        { journee: 5, date: "../01", equipe1: "EXALTIA GTR", equipe2: "La Convergence", score1: null, score2: null },
-        { journee: 5, date: "../01", equipe1: "GOD1N 2", equipe2: "Nitro team", score1: null, score2: null },
-        { journee: 5, date: "../01", equipe1: "LES COPAINGS", equipe2: "Austral", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "Nitro team", equipe2: "EXALTIA GTR", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "La Convergence", equipe2: "Team BSK G", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "GOD1N 2", equipe2: "Austral", score1: null, score2: null },
+        { journee: 5, date: "../01", equipe1: "LES COPAINGS", equipe2: "RLC VESOUL", score1: null, score2: null },
 
         // SEMAINE 6
-        { journee: 6, date: "../01", equipe1: "EXALTIA GTR", equipe2: "Nitro team", score1: null, score2: null },
-        { journee: 6, date: "../01", equipe1: "La Convergence", equipe2: "Austral", score1: null, score2: null },
-        { journee: 6, date: "../01", equipe1: "LES COPAINGS", equipe2: "Team BSK G", score1: null, score2: null },
+        { journee: 6, date: "../01", equipe1: "Team BSK G", equipe2: "Nitro team", score1: null, score2: null },
+        { journee: 6, date: "../01", equipe1: "Austral", equipe2: "EXALTIA GTR", score1: null, score2: null },
+        { journee: 6, date: "../01", equipe1: "RLC VESOUL", equipe2: "La Convergence", score1: null, score2: null },
+        { journee: 6, date: "../01", equipe1: "LES COPAINGS", equipe2: "GOD1N 2", score1: null, score2: null },
 
         // SEMAINE 7
-        { journee: 7, date: "../01", equipe1: "EXALTIA GTR", equipe2: "Austral", score1: null, score2: null },
-        { journee: 7, date: "../01", equipe1: "La Convergence", equipe2: "Team BSK G", score1: null, score2: null },
-        { journee: 7, date: "../01", equipe1: "GOD1N 2", equipe2: "LES COPAINGS", score1: null, score2: null }
+        { journee: 7, date: "../01", equipe1: "Nitro team", equipe2: "Austral", score1: null, score2: null },
+        { journee: 7, date: "../01", equipe1: "Team BSK G", equipe2: "RLC VESOUL", score1: null, score2: null },
+        { journee: 7, date: "../01", equipe1: "EXALTIA GTR", equipe2: "LES COPAINGS", score1: null, score2: null },
+        { journee: 7, date: "../01", equipe1: "La Convergence", equipe2: "GOD1N 2", score1: null, score2: null }
       ]
     }
   ]
