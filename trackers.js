@@ -24,7 +24,7 @@ const TRACKERS = {
   "Joxalss": "https://rocketleague.tracker.network/rocket-league/profile/epic/Joxalss/overview",
   "SlowzyVx": "https://rocketleague.tracker.network/rocket-league/profile/epic/SlowzyVx/overview",
   "Imperial": "https://rocketleague.tracker.network/rocket-league/profile/epic/CrOniiKisBack/overview",
-  "Charlou": "https://rocketleague.tracker.network/rocket-league/profile/epic/Charlou1506/overview",
+  "Kiritwin": "https://rocketleague.tracker.network/rocket-league/profile/epic/Kiritwin/overview",
   "Snoko": "https://rocketleague.tracker.network/rocket-league/profile/epic/Snoko_79/overview",
   "Elyxoyt": "https://rocketleague.tracker.network/rocket-league/profile/epic/Elyxo%20YT/overview",
   "axiemm": "https://rocketleague.tracker.network/rocket-league/profile/epic/axiemm08/overview",
