@@ -18,7 +18,7 @@ const LIGUE = {
       nom: "A",
       equipes: [
         { nom: "GOD1N 1", logo: "logo/logoGOD1.png", capitaine: "VexusBenj", joueurs: ["VexusBenj", "Neyoh", "Warm_Kast"] },
-        { nom: "Team MRL", logo: "logo/logoMRL.png", capitaine: "SlowzyVx", joueurs: ["SlowzyVx", "Imperial", "Charlou"] },
+        { nom: "Team MRL", logo: "logo/logoMRL.png", capitaine: "SlowzyVx", joueurs: ["SlowzyVx", "Imperial", "Kiritwin"] },
         { nom: "Seleciao", capitaine: "Eatex", joueurs: ["Eatex", "hirovega00", "corveeras__", "KC_Euclase"] },
         { nom: "Space Corp", logo: "logo/logoSpaceCorp.png", capitaine: "Neolio_", joueurs: ["Neolio_", "4.z.o.r", "S7KH."] },
         { nom: "K-team", logo: "logo/logoKteam.png", capitaine: "NeKom", joueurs: ["NeKom", "Sogaxi", "Let_me_do_it47", "Minatooo"] },
